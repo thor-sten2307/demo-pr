@@ -4,12 +4,12 @@ Willkommen zu meinem ersten GitHub Projekt!
 
 ## Beschreibung
 
-Dieses Projekt ist ein einfaches Demoo-Projekt zum Ausprobieren von Git und GitHub.
+Dieses Projekt ist ein einfaches Demo-Projekt zum Ausprobieren von Git und GitHub.
 
 ## Funktionen
 
 - Versionskontrolle mit Git
-- Zusammenarbiet mit GitHub
+- Zusammenarbeit mit GitHub
 - Pull Requests erstellen und reviewen
 
 ## Installation
